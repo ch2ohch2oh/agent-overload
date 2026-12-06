@@ -15,6 +15,10 @@ flowchart LR
     F --> V["H.264 MP4"]
 ```
 
+## GitHub Pages
+
+The Pages workflow builds a static site that renders the film in the viewer’s browser. GitHub Pages serves the files; playback does not require an application server.
+
 ## Setup and preview
 
 Requires Node.js, Chrome (or Playwright-installed Chromium), Python 3, and FFmpeg with libx264. Install the JavaScript dependencies once:

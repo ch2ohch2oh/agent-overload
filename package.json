@@ -9,7 +9,8 @@
     "review-stills": "node web/scripts/review-stills.mjs",
     "format": "prettier --write web/src web/scripts/*.mjs",
     "format:check": "prettier --check web/src web/scripts/*.mjs",
-    "test:playback": "node web/scripts/test-playback.mjs"
+    "test:playback": "node web/scripts/test-playback.mjs",
+    "build:pages": "node web/scripts/build-pages.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

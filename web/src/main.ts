@@ -6,7 +6,11 @@ const clock = document.querySelector<HTMLOutputElement>("#clock")!;
 const button = document.querySelector<HTMLButtonElement>("#play")!;
 const renderMode = new URLSearchParams(location.search).has("render");
 if (renderMode) document.body.classList.add("render");
-const audio = renderMode ? null : new Audio("/web/preview-audio.m4a");
+const base = import.meta.env.BASE_URL;
+const audioPath = import.meta.env.PROD
+  ? `${base}preview-audio.m4a`
+  : "/web/preview-audio.m4a";
+const audio = renderMode ? null : new Audio(audioPath);
 const assetNames = [
   "macos-wallpaper.jpg",
   "finder.png",
@@ -27,7 +31,9 @@ await Promise.all(
           resolve();
         };
         img.onerror = () => reject(new Error(`Missing asset: ${name}`));
-        img.src = `/assets/${name}`;
+        img.src = import.meta.env.PROD
+          ? `${base}film-assets/${name}`
+          : `/assets/${name}`;
       }),
   ),
 );
