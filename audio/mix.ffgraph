@@ -1,0 +1,13 @@
+[0:a]aresample=48000,asplit=4[opening][repeat_a][repeat_b][climax];
+[opening]atrim=end=6.471,asetpts=PTS-STARTPTS[a];
+[repeat_a]atrim=start=4.327:end=6.474,asetpts=PTS-STARTPTS[b];
+[repeat_b]atrim=start=4.327:end=6.474,asetpts=PTS-STARTPTS[c];
+[climax]atrim=start=6.471:end=8.550,asetpts=PTS-STARTPTS[d];
+[a][b]acrossfade=d=0.0065[ab];
+[ab][c]acrossfade=d=0.0065[abc];
+[abc][d]acrossfade=d=0.0065,atempo=0.97475,asetpts=PTS-STARTPTS,
+volume='0.72+0.11*clip((t-1.0)/1.1,0,1)+0.14*clip((t-7.56)/3.4,0,1)':eval=frame,
+apad,atrim=duration=13[score];
+[1:a]aresample=48000,pan=stereo|c0=c0|c1=c0,volume=1.35[keys];
+[score][keys]amix=inputs=2:duration=first:normalize=0,
+alimiter=limit=0.95:level=false:latency=1,afade=t=out:st=12.994:d=0.006[mix]
