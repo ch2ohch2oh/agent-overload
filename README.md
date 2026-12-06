@@ -8,7 +8,7 @@ A staged macOS desktop film in which Ghostty agent windows multiply until the de
 
 ```mermaid
 flowchart LR
-    S["scene.json<br/>timeline data"] --> R["TypeScript<br/>renderFrame(t)"]
+    S["scene.ts<br/>timeline data"] --> R["TypeScript<br/>renderFrame(t)"]
     R --> C["Chrome<br/>1920×1080 canvas"]
     C -->|"PNG frames via Playwright"| F["FFmpeg"]
     A["Score + synthesized keystrokes"] --> F
@@ -48,7 +48,7 @@ Open `review/stills/index.html` to compare the frames. To extract seven evenly s
 
 ## Project files
 
-- `web/src/scene.json` defines the timeline, transcripts, windows, and pointer movement; `web/src/main.ts` draws each frame.
+- `web/src/scene.ts` defines the timeline, transcripts, windows, and pointer movement; `web/src/renderer.ts` draws each frame and `web/src/main.ts` handles preview controls.
 - `web/scripts/` contains the video export, preview audio, and still review scripts.
 - `assets/` contains desktop imagery; `audio/` contains the score and mixing filter; `web/scripts/synthesize-keystrokes.py` synthesizes effects.
 - `suno-soundtrack-prompt.txt` contains the soundtrack prompt.
