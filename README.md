@@ -2,6 +2,10 @@
 
 A staged macOS desktop film in which Ghostty agent windows multiply until the desktop crashes. The renderer produces a 14.25-second film. Rendered videos and review frames are generated locally and are not tracked in Git.
 
+![Agent Overload: a crowded macOS desktop with terminals working on different projects](docs/screenshot.png)
+
+## How the film is rendered
+
 ```mermaid
 flowchart LR
     S["Scene.swift<br/>timeline data"] --> R["render(t)"]
