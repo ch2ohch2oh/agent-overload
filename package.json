@@ -7,8 +7,8 @@
     "check": "tsc --noEmit && vite build",
     "render": "node web/scripts/render.mjs",
     "review-stills": "node web/scripts/review-stills.mjs",
-    "format": "prettier --write web/src",
-    "format:check": "prettier --check web/src"
+    "format": "prettier --write web/src web/scripts/*.mjs",
+    "format:check": "prettier --check web/src web/scripts/*.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
