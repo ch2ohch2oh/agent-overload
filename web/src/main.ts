@@ -38,39 +38,60 @@ function render(timestamp: number) {
   clock.value = `${timestamp.toFixed(2)} s`;
 }
 
+const duration = 14.25;
+const lastFrame = 14.2333;
+let playhead = 0;
+let playing = false;
+let lastTick = 0;
+let animationFrame = 0;
+
 Object.assign(window, { renderFrame: render });
-render(0);
+render(playhead);
+
 slider.addEventListener("input", () => {
-  const t = Number(slider.value);
-  render(t);
-  if (audio) audio.currentTime = t;
+  playhead = Number(slider.value);
+  render(playhead);
+  if (audio) audio.currentTime = playhead;
+  // A seek while playing starts a new interval at the selected position.
+  lastTick = performance.now();
 });
-let playing = false,
-  last = 0;
+
 button.onclick = () => {
-  playing = !playing;
-  button.textContent = playing ? "Pause" : "Play";
-  last = performance.now();
-  if (audio) {
-    if (playing) {
-      audio.currentTime = Number(slider.value);
-      void audio
-        .play()
-        .catch((error) => console.error("Audio playback failed:", error));
-    } else audio.pause();
+  if (playing) {
+    playing = false;
+    button.textContent = "Play";
+    cancelAnimationFrame(animationFrame);
+    audio?.pause();
+    return;
   }
-  if (playing) requestAnimationFrame(tick);
+
+  if (playhead >= lastFrame) {
+    playhead = 0;
+    render(playhead);
+  }
+  playing = true;
+  button.textContent = "Pause";
+  lastTick = performance.now();
+  if (audio) {
+    audio.currentTime = playhead;
+    void audio
+      .play()
+      .catch((error) => console.error("Audio playback failed:", error));
+  }
+  animationFrame = requestAnimationFrame(tick);
 };
+
 function tick(now: number) {
   if (!playing) return;
-  let t = Number(slider.value) + (now - last) / 1000;
-  last = now;
-  if (t >= 14.25) {
-    t = 14.2333;
+  // Keep the accumulated time independent of the slider's frame-sized steps.
+  playhead += (now - lastTick) / 1000;
+  lastTick = now;
+  if (playhead >= duration) {
+    playhead = lastFrame;
     playing = false;
     button.textContent = "Play";
     audio?.pause();
   }
-  render(t);
-  if (playing) requestAnimationFrame(tick);
+  render(playhead);
+  if (playing) animationFrame = requestAnimationFrame(tick);
 }
