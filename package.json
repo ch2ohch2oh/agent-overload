@@ -1,0 +1,21 @@
+{
+  "name": "agent-overload",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "node web/scripts/prepare-audio.mjs && vite --host 127.0.0.1",
+    "check": "tsc --noEmit && vite build",
+    "render": "node web/scripts/render.mjs",
+    "review-stills": "node web/scripts/review-stills.mjs",
+    "format": "prettier --write web/src web/scripts/*.mjs",
+    "format:check": "prettier --check web/src web/scripts/*.mjs",
+    "test:playback": "node web/scripts/test-playback.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "playwright": "^1.50.0",
+    "prettier": "^3.10.2",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}

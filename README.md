@@ -1,6 +1,6 @@
 # Agent Overload
 
-A staged macOS desktop film in which Ghostty agent windows multiply until the desktop crashes. The renderer produces a 14.25-second film. Rendered videos and review frames are generated locally and are not tracked in Git.
+A staged macOS desktop film in which Ghostty agent windows multiply until the desktop crashes. The film is rendered in Chrome with TypeScript and HTML Canvas; it runs for 14.25 seconds. Rendered videos and review frames are generated locally and are not tracked in Git.
 
 ![Agent Overload: a crowded macOS desktop with terminals working on different projects](docs/screenshot.png)
 
@@ -8,23 +8,33 @@ A staged macOS desktop film in which Ghostty agent windows multiply until the de
 
 ```mermaid
 flowchart LR
-    S["Scene.swift<br/>timeline data"] --> R["render(t)"]
-    M["main.swift<br/>frame loop + drawing code"] --> R
-    R --> C["Core Graphics<br/>1920x1080 BGRA canvas"]
-    C -->|"one raw frame"| F["ffmpeg stdin"]
+    S["scene.ts<br/>timeline data"] --> R["TypeScript<br/>renderFrame(t)"]
+    R --> C["Chrome<br/>1920×1080 canvas"]
+    C -->|"PNG frames via Playwright"| F["FFmpeg"]
+    A["Score + synthesized keystrokes"] --> F
     F --> V["H.264 MP4"]
 ```
 
-## Rebuild
+## Setup and preview
 
-Requires macOS, Swift, Python 3, and FFmpeg with libx264. The output path must not already exist.
+Requires Node.js, Chrome (or Playwright-installed Chromium), Python 3, and FFmpeg with libx264. Install the JavaScript dependencies once:
 
 ```sh
-just build exports/scored.mp4           # score and synthesized keystrokes
+npm install
+just preview
+```
+
+Open [http://127.0.0.1:5173/web/](http://127.0.0.1:5173/web/) to play or scrub through the film with its soundtrack. Set `CHROME_PATH` to a browser executable if Chrome is unavailable. The `just` commands require `just`.
+
+## Build
+
+```sh
+just build                              # score and synthesized keystrokes
+just build exports/scored.mp4           # custom output path
 just build --silent exports/silent.mp4  # no audio
 ```
 
-Without arguments, the script writes `exports/agent-overload.mp4`. It builds in a temporary directory and cleans up afterward. You can also run `./rebuild.sh` directly. The `just` commands require `just`.
+The default output is `exports/agent-overload.mp4`. The build refuses to overwrite an existing file.
 
 ## Review
 
@@ -38,6 +48,7 @@ Open `review/stills/index.html` to compare the frames. To extract seven evenly s
 
 ## Project files
 
-- `Scene.swift` defines the timeline, transcripts, windows, and pointer movement; `main.swift` renders frames.
-- `assets/` contains desktop imagery; `audio/` contains the score and mixing filter; `sound.py` synthesizes effects.
+- `web/src/scene.ts` defines the timeline, transcripts, windows, and pointer movement; `web/src/renderer.ts` draws each frame and `web/src/main.ts` handles preview controls.
+- `web/scripts/` contains the video export, preview audio, and still review scripts.
+- `assets/` contains desktop imagery; `audio/` contains the score and mixing filter; `web/scripts/synthesize-keystrokes.py` synthesizes effects.
 - `suno-soundtrack-prompt.txt` contains the soundtrack prompt.
