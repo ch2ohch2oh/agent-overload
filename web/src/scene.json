@@ -1,0 +1,2959 @@
+{
+  "drags" : [
+    {
+      "delta" : [
+        92,
+        -62
+      ],
+      "end" : 3.3199999999999998,
+      "grab" : [
+        1268,
+        166
+      ],
+      "start" : 2.9900000000000002,
+      "window" : 1
+    },
+    {
+      "delta" : [
+        -69,
+        24
+      ],
+      "end" : 5.5,
+      "grab" : [
+        645,
+        488
+      ],
+      "start" : 5.2699999999999996,
+      "window" : 3
+    }
+  ],
+  "points" : [
+    {
+      "at" : 0,
+      "x" : 421,
+      "y" : 447
+    },
+    {
+      "at" : 0.25,
+      "x" : 614,
+      "y" : 452
+    },
+    {
+      "at" : 1.3700000000000001,
+      "x" : 622,
+      "y" : 459
+    },
+    {
+      "at" : 1.6399999999999999,
+      "x" : 637,
+      "y" : 460
+    },
+    {
+      "at" : 1.8400000000000001,
+      "x" : 980,
+      "y" : 294
+    },
+    {
+      "at" : 2.0600000000000001,
+      "x" : 1275,
+      "y" : 433
+    },
+    {
+      "at" : 2.79,
+      "x" : 1263,
+      "y" : 433
+    },
+    {
+      "at" : 2.9900000000000002,
+      "x" : 1268,
+      "y" : 166
+    },
+    {
+      "at" : 3.3199999999999998,
+      "x" : 1360,
+      "y" : 104
+    },
+    {
+      "at" : 3.46,
+      "x" : 1360,
+      "y" : 104
+    },
+    {
+      "at" : 3.7200000000000002,
+      "x" : 919,
+      "y" : 630
+    },
+    {
+      "at" : 4.4100000000000001,
+      "x" : 918,
+      "y" : 632
+    },
+    {
+      "at" : 4.71,
+      "x" : 930,
+      "y" : 803
+    },
+    {
+      "at" : 5.0999999999999996,
+      "x" : 923,
+      "y" : 809
+    },
+    {
+      "at" : 5.2699999999999996,
+      "x" : 645,
+      "y" : 488
+    },
+    {
+      "at" : 5.5,
+      "x" : 576,
+      "y" : 512
+    },
+    {
+      "at" : 5.7599999999999998,
+      "x" : 548,
+      "y" : 736
+    },
+    {
+      "at" : 6.0800000000000001,
+      "x" : 554,
+      "y" : 739
+    },
+    {
+      "at" : 6.29,
+      "x" : 744,
+      "y" : 716
+    },
+    {
+      "at" : 6.5499999999999998,
+      "x" : 410,
+      "y" : 105
+    },
+    {
+      "at" : 6.6200000000000001,
+      "x" : 410,
+      "y" : 105
+    },
+    {
+      "at" : 6.7800000000000002,
+      "x" : 848,
+      "y" : 421
+    },
+    {
+      "at" : 6.96,
+      "x" : 801,
+      "y" : 421
+    },
+    {
+      "at" : 7.1900000000000004,
+      "x" : 795,
+      "y" : 422
+    },
+    {
+      "at" : 7.3799999999999999,
+      "x" : 1434,
+      "y" : 167
+    },
+    {
+      "at" : 7.4500000000000002,
+      "x" : 1434,
+      "y" : 167
+    },
+    {
+      "at" : 7.7599999999999998,
+      "x" : 1401,
+      "y" : 296
+    },
+    {
+      "at" : 8.1199999999999992,
+      "x" : 1073,
+      "y" : 378
+    },
+    {
+      "at" : 8.5,
+      "x" : 1081,
+      "y" : 911
+    },
+    {
+      "at" : 8.5899999999999999,
+      "x" : 1081,
+      "y" : 911
+    },
+    {
+      "at" : 8.9800000000000004,
+      "x" : 1110,
+      "y" : 909
+    },
+    {
+      "at" : 9.3200000000000003,
+      "x" : 452,
+      "y" : 951
+    },
+    {
+      "at" : 9.3800000000000008,
+      "x" : 452,
+      "y" : 951
+    },
+    {
+      "at" : 9.6400000000000006,
+      "x" : 539,
+      "y" : 720
+    },
+    {
+      "at" : 10.23,
+      "x" : 555,
+      "y" : 724
+    },
+    {
+      "at" : 10.859999999999999,
+      "x" : 989,
+      "y" : 757
+    },
+    {
+      "at" : 11.220000000000001,
+      "x" : 1195,
+      "y" : 630
+    },
+    {
+      "at" : 11.65,
+      "x" : 1197,
+      "y" : 624
+    },
+    {
+      "at" : 12.140000000000001,
+      "x" : 615,
+      "y" : 975
+    },
+    {
+      "at" : 12.4,
+      "x" : 607,
+      "y" : 971
+    },
+    {
+      "at" : 12.67,
+      "x" : 925,
+      "y" : 886
+    },
+    {
+      "at" : 13,
+      "x" : 926,
+      "y" : 888
+    },
+    {
+      "at" : 13.359999999999999,
+      "x" : 1128,
+      "y" : 602
+    }
+  ],
+  "raises" : [
+    {
+      "at" : 6.5599999999999996,
+      "id" : 0
+    },
+    {
+      "at" : 7.3499999999999996,
+      "id" : 1
+    },
+    {
+      "at" : 8.3200000000000003,
+      "id" : 2
+    },
+    {
+      "at" : 9.1600000000000001,
+      "id" : 3
+    },
+    {
+      "at" : 10.039999999999999,
+      "id" : 0
+    }
+  ],
+  "terminals" : [
+    {
+      "birth" : -1,
+      "panes" : [
+        {
+          "color" : 10671029,
+          "input" : "› ",
+          "lines" : [
+            {
+              "at" : -18,
+              "tone" : "dim",
+              "value" : "riemann on explore\/zeros"
+            },
+            {
+              "at" : -17,
+              "tone" : "shell",
+              "value" : "codex resume --last"
+            },
+            {
+              "at" : -16,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -15,
+              "tone" : "dim",
+              "value" : "╭──────────────────────────────────────────╮"
+            },
+            {
+              "at" : -14,
+              "tone" : "plain",
+              "value" : "│  >_ OpenAI Codex                         │"
+            },
+            {
+              "at" : -13,
+              "tone" : "dim",
+              "value" : "│     ~\/research\/riemann                   │"
+            },
+            {
+              "at" : -12,
+              "tone" : "dim",
+              "value" : "╰──────────────────────────────────────────╯"
+            },
+            {
+              "at" : -11,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -10,
+              "tone" : "ask",
+              "value" : "Prove the Riemann hypothesis."
+            },
+            {
+              "at" : -9,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -8,
+              "tone" : "plain",
+              "value" : "• I’ll investigate the nontrivial zeros."
+            },
+            {
+              "at" : -7,
+              "tone" : "dim",
+              "value" : "  └ Read notes\/explicit_formula.md"
+            },
+            {
+              "at" : -5,
+              "tone" : "dim",
+              "value" : "  └ Search literature for zero-free regions"
+            },
+            {
+              "at" : -4,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -3,
+              "tone" : "plain",
+              "value" : "The critical line is Re(s) = 1\/2."
+            },
+            {
+              "at" : 0.089999999999999997,
+              "tone" : "plain",
+              "value" : "Numerical evidence is not a proof."
+            },
+            {
+              "at" : 0.20000000000000001,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 1.3999999999999999,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 1.6100000000000001,
+              "tone" : "plain",
+              "value" : "• I’ll test a spectral approach to the zeros."
+            },
+            {
+              "at" : 1.9099999999999999,
+              "tone" : "tool",
+              "value" : "  └ Edited notes\/hilbert_polya.md"
+            },
+            {
+              "at" : 2.1299999999999999,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 2.2999999999999998,
+              "tone" : "remove",
+              "value" : "    − Assume the operator is self-adjoint"
+            },
+            {
+              "at" : 2.4700000000000002,
+              "tone" : "add",
+              "value" : "    + Investigate self-adjoint candidates"
+            },
+            {
+              "at" : 2.73,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 3.2000000000000002,
+              "tone" : "tool",
+              "value" : "  └ Added a check for known zeros"
+            },
+            {
+              "at" : 4.2000000000000002,
+              "tone" : "tool",
+              "value" : "  └ Running numerical verification"
+            },
+            {
+              "at" : 5.0599999999999996,
+              "tone" : "ok",
+              "value" : "     First 100 zeros agree"
+            },
+            {
+              "at" : 5.4800000000000004,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 6.0199999999999996,
+              "tone" : "plain",
+              "value" : "The proof still needs a rigorous argument."
+            },
+            {
+              "at" : 6.1799999999999997,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 7.2800000000000002,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 7.5199999999999996,
+              "tone" : "tool",
+              "value" : "  └ Running higher-precision checks"
+            },
+            {
+              "at" : 8.1199999999999992,
+              "tone" : "dim",
+              "value" : "     zeros 1–100 ............ [ 44%]"
+            },
+            {
+              "at" : 8.6799999999999997,
+              "tone" : "dim",
+              "value" : "     precision checks ....... [ 84%]"
+            },
+            {
+              "at" : 9.4000000000000004,
+              "tone" : "dim",
+              "value" : "     symmetry checks ........ [100%]"
+            },
+            {
+              "at" : 10.18,
+              "tone" : "ok",
+              "value" : "     Numerical checks passed"
+            },
+            {
+              "at" : 10.460000000000001,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 10.74,
+              "tone" : "plain",
+              "value" : "• No proof yet. I’ll examine the assumptions."
+            },
+            {
+              "at" : 11.199999999999999,
+              "tone" : "tool",
+              "value" : "  └ Read notes\/open_questions.md"
+            },
+            {
+              "at" : 11.44,
+              "tone" : "dim",
+              "value" : "     Self-adjointness remains unproven."
+            },
+            {
+              "at" : 11.92,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 12.27,
+              "tone" : "dim",
+              "value" : "  notes\/hilbert_polya.md  | 8 ++++++--"
+            },
+            {
+              "at" : 12.550000000000001,
+              "tone" : "dim",
+              "value" : "  scripts\/check_zeros.sage  | 9 +++++++++"
+            },
+            {
+              "at" : 12.960000000000001,
+              "tone" : "dim",
+              "value" : "  2 files changed"
+            },
+            {
+              "at" : 13.529999999999999,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 14.23,
+              "tone" : "plain",
+              "value" : "• The conjecture remains open."
+            },
+            {
+              "at" : 14.41,
+              "tone" : "plain",
+              "value" : ""
+            }
+          ],
+          "prompts" : [
+            {
+              "end" : 1.3600000000000001,
+              "ready" : 1.25,
+              "start" : 0.40999999999999998,
+              "value" : "Explore a spectral approach to the zeros."
+            },
+            {
+              "end" : 7.25,
+              "ready" : 7.1399999999999997,
+              "start" : 6.8200000000000003,
+              "value" : "Check the numerical evidence."
+            }
+          ]
+        },
+        {
+          "color" : 10671029,
+          "input" : "❯ ",
+          "lines" : [
+            {
+              "at" : -10,
+              "tone" : "shell",
+              "value" : "sage check_zeros.sage --bits 100"
+            },
+            {
+              "at" : -9,
+              "tone" : "plain",
+              "value" : "checking nontrivial zeta zeros"
+            },
+            {
+              "at" : -8,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -7,
+              "tone" : "dim",
+              "value" : "________ critical line check ________"
+            },
+            {
+              "at" : -6,
+              "tone" : "remove",
+              "value" : "first zero: 14.1347251417i"
+            },
+            {
+              "at" : -5,
+              "tone" : "remove",
+              "value" : "Re(s) = 0.5000000000"
+            },
+            {
+              "at" : -4,
+              "tone" : "warn",
+              "value" : "100 zeros verified numerically"
+            },
+            {
+              "at" : -3,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -2,
+              "tone" : "shell",
+              "value" : "git status --short"
+            },
+            {
+              "at" : -1,
+              "tone" : "dim",
+              "value" : " M notes\/hilbert_polya.md"
+            },
+            {
+              "at" : 4.25,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 4.3399999999999999,
+              "tone" : "shell",
+              "value" : "sage check_zeros.sage --bits 200"
+            },
+            {
+              "at" : 4.6100000000000003,
+              "tone" : "plain",
+              "value" : "checking zeros..."
+            },
+            {
+              "at" : 5.0499999999999998,
+              "tone" : "plain",
+              "value" : "..........             [100%]"
+            },
+            {
+              "at" : 5.21,
+              "tone" : "ok",
+              "value" : "100 zeros verified"
+            },
+            {
+              "at" : 7.4699999999999998,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 7.5599999999999996,
+              "tone" : "shell",
+              "value" : "sage check_symmetry.sage"
+            },
+            {
+              "at" : 8.1799999999999997,
+              "tone" : "plain",
+              "value" : "...................     [ 44%]"
+            },
+            {
+              "at" : 8.7200000000000006,
+              "tone" : "plain",
+              "value" : ".................       [ 84%]"
+            },
+            {
+              "at" : 9.4299999999999997,
+              "tone" : "plain",
+              "value" : ".......                 [100%]"
+            },
+            {
+              "at" : 10.24,
+              "tone" : "ok",
+              "value" : "symmetry checks passed"
+            },
+            {
+              "at" : 14.949999999999999,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 15.720000000000001,
+              "tone" : "shell",
+              "value" : "git status --short"
+            },
+            {
+              "at" : 15.91,
+              "tone" : "dim",
+              "value" : " M notes\/hilbert_polya.md"
+            },
+            {
+              "at" : 16.100000000000001,
+              "tone" : "dim",
+              "value" : " M scripts\/check_zeros.sage"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        },
+        {
+          "color" : 10671029,
+          "input" : "❯ ",
+          "lines" : [
+            {
+              "at" : 6.5700000000000003,
+              "tone" : "shell",
+              "value" : "cat notes\/open_questions.md"
+            },
+            {
+              "at" : 6.71,
+              "tone" : "dim",
+              "value" : " Hilbert–Pólya approach"
+            },
+            {
+              "at" : 6.9100000000000001,
+              "tone" : "dim",
+              "value" : " Self-adjoint operator?"
+            },
+            {
+              "at" : 7.0999999999999996,
+              "tone" : "dim",
+              "value" : " Spectral correspondence?"
+            },
+            {
+              "at" : 7.4299999999999997,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 9.8100000000000005,
+              "tone" : "shell",
+              "value" : "rg self-adjoint notes\/"
+            },
+            {
+              "at" : 10.130000000000001,
+              "tone" : "tool",
+              "value" : "notes\/hilbert_polya.md: candidate operator"
+            },
+            {
+              "at" : 10.4,
+              "tone" : "remove",
+              "value" : "- assume self-adjointness"
+            },
+            {
+              "at" : 10.56,
+              "tone" : "add",
+              "value" : "+ establish domain and boundary conditions"
+            },
+            {
+              "at" : 10.720000000000001,
+              "tone" : "add",
+              "value" : "+ prove self-adjointness"
+            },
+            {
+              "at" : 12.1,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 12.42,
+              "tone" : "shell",
+              "value" : "git diff --check"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        93,
+        88,
+        1164,
+        819
+      ],
+      "title" : "riemann — codex"
+    },
+    {
+      "birth" : 1.71,
+      "panes" : [
+        {
+          "color" : 15246210,
+          "input" : "❯ ",
+          "lines" : [
+            {
+              "at" : -12,
+              "tone" : "shell",
+              "value" : "claude --continue"
+            },
+            {
+              "at" : -11,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -10,
+              "tone" : "tool",
+              "value" : "▐▛███▜▌  Claude Code"
+            },
+            {
+              "at" : -9,
+              "tone" : "dim",
+              "value" : "▝▜███▛▘  ~\/dev\/linux-in-rust"
+            },
+            {
+              "at" : -8,
+              "tone" : "tool",
+              "value" : "  ▘▘ ▝▝"
+            },
+            {
+              "at" : -7,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -6,
+              "tone" : "ask",
+              "value" : "Rewrite Linux in Rust."
+            },
+            {
+              "at" : -5,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -4,
+              "tone" : "tool",
+              "value" : "● Read(kernel\/sched\/core.c)"
+            },
+            {
+              "at" : -3,
+              "tone" : "dim",
+              "value" : "  ⎿ Read 116 lines"
+            },
+            {
+              "at" : -2,
+              "tone" : "tool",
+              "value" : "● Read(rust\/kernel\/task.rs)"
+            },
+            {
+              "at" : -1,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 0.69999999999999996,
+              "tone" : "plain",
+              "value" : "The scheduler has a few moving parts."
+            },
+            {
+              "at" : 1.3,
+              "tone" : "plain",
+              "value" : "Let’s start with the task abstraction."
+            },
+            {
+              "at" : 1.5800000000000001,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 2.8599999999999999,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 3.0499999999999998,
+              "tone" : "tool",
+              "value" : "● Update(rust\/kernel\/task.rs)"
+            },
+            {
+              "at" : 3.3500000000000001,
+              "tone" : "dim",
+              "value" : "  ⎿ Added 4 lines, removed 2 lines"
+            },
+            {
+              "at" : 3.6299999999999999,
+              "tone" : "add",
+              "value" : "    + pub struct Task {"
+            },
+            {
+              "at" : 3.8599999999999999,
+              "tone" : "add",
+              "value" : "    +   state: TaskState,"
+            },
+            {
+              "at" : 4.1799999999999997,
+              "tone" : "add",
+              "value" : "    + }"
+            },
+            {
+              "at" : 4.5199999999999996,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 4.9400000000000004,
+              "tone" : "tool",
+              "value" : "● Write(rust\/kernel\/scheduler.rs)"
+            },
+            {
+              "at" : 5.4800000000000004,
+              "tone" : "dim",
+              "value" : "  ⎿ Wrote 34 lines"
+            },
+            {
+              "at" : 6.0199999999999996,
+              "tone" : "tool",
+              "value" : "● Bash(cargo test -p scheduler)"
+            },
+            {
+              "at" : 7.3200000000000003,
+              "tone" : "dim",
+              "value" : "  ⎿ running scheduler unit tests"
+            },
+            {
+              "at" : 7.8799999999999999,
+              "tone" : "ok",
+              "value" : "     ✓ task state transitions"
+            },
+            {
+              "at" : 8.1400000000000006,
+              "tone" : "ok",
+              "value" : "     ✓ round-robin queue"
+            },
+            {
+              "at" : 8.5199999999999996,
+              "tone" : "ok",
+              "value" : "     ✓ idle task selection"
+            },
+            {
+              "at" : 8.8399999999999999,
+              "tone" : "ok",
+              "value" : "     3 passed (2.6s)"
+            },
+            {
+              "at" : 9.25,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 9.8399999999999999,
+              "tone" : "plain",
+              "value" : "The prototype compiles. Linux is still enormous."
+            },
+            {
+              "at" : 10.06,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 12.18,
+              "tone" : "tool",
+              "value" : "● Bash(cargo clippy)"
+            },
+            {
+              "at" : 12.449999999999999,
+              "tone" : "dim",
+              "value" : "  ⎿ checking kernel prototype"
+            },
+            {
+              "at" : 13.69,
+              "tone" : "ok",
+              "value" : "     0 errors, 0 warnings"
+            },
+            {
+              "at" : 14.359999999999999,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 15.050000000000001,
+              "tone" : "plain",
+              "value" : "Next: memory management."
+            }
+          ],
+          "prompts" : [
+            {
+              "end" : 2.7599999999999998,
+              "ready" : 2.5699999999999998,
+              "start" : 1.95,
+              "value" : "Start with a Rust scheduler prototype."
+            }
+          ]
+        },
+        {
+          "color" : 10336748,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : -12,
+              "tone" : "shell",
+              "value" : "cargo build -p kernel"
+            },
+            {
+              "at" : -11,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -10,
+              "tone" : "ok",
+              "value" : "  Compiling kernel v0.1.0"
+            },
+            {
+              "at" : -9,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -8,
+              "tone" : "tool",
+              "value" : "  target: aarch64-unknown-none"
+            },
+            {
+              "at" : -7,
+              "tone" : "dim",
+              "value" : "  profile: development"
+            },
+            {
+              "at" : -6,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 0.25,
+              "tone" : "plain",
+              "value" : "14:38:44  building scheduler"
+            },
+            {
+              "at" : 1.52,
+              "tone" : "plain",
+              "value" : "14:38:45  checking task state"
+            },
+            {
+              "at" : 3.5800000000000001,
+              "tone" : "ok",
+              "value" : "14:38:47  compiled scheduler"
+            },
+            {
+              "at" : 3.6800000000000002,
+              "tone" : "dim",
+              "value" : "  rust\/kernel\/scheduler.rs"
+            },
+            {
+              "at" : 5.2199999999999998,
+              "tone" : "plain",
+              "value" : "14:38:49  checking memory"
+            },
+            {
+              "at" : 6.5599999999999996,
+              "tone" : "plain",
+              "value" : "14:38:51  building drivers"
+            },
+            {
+              "at" : 7.9400000000000004,
+              "tone" : "plain",
+              "value" : "14:38:52  linking kernel"
+            },
+            {
+              "at" : 8.6500000000000004,
+              "tone" : "plain",
+              "value" : "14:38:53  build in progress"
+            },
+            {
+              "at" : 10.960000000000001,
+              "tone" : "plain",
+              "value" : "14:38:55  running tests"
+            },
+            {
+              "at" : 13.24,
+              "tone" : "plain",
+              "value" : "14:38:57  tests in progress"
+            },
+            {
+              "at" : 15.199999999999999,
+              "tone" : "plain",
+              "value" : "14:38:59  prototype ready"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        791,
+        150,
+        963,
+        743
+      ],
+      "title" : "linux-in-rust — claude"
+    },
+    {
+      "birth" : 3.4199999999999999,
+      "panes" : [
+        {
+          "color" : 10336748,
+          "input" : "> ",
+          "lines" : [
+            {
+              "at" : -8,
+              "tone" : "shell",
+              "value" : "gemini --resume latest"
+            },
+            {
+              "at" : -7,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -6,
+              "tone" : "tool",
+              "value" : "✦ Gemini CLI"
+            },
+            {
+              "at" : -5,
+              "tone" : "dim",
+              "value" : "  ~\/research\/fusion"
+            },
+            {
+              "at" : -4,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : -3,
+              "tone" : "ask",
+              "value" : "Design a net-positive fusion reactor."
+            },
+            {
+              "at" : -2,
+              "tone" : "tool",
+              "value" : "╭─ read_file: reactor\/plasma.yaml"
+            },
+            {
+              "at" : -1,
+              "tone" : "dim",
+              "value" : "╰─ tokamak parameters loaded"
+            },
+            {
+              "at" : 0.64000000000000001,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 1.73,
+              "tone" : "plain",
+              "value" : "The plasma needs stable confinement."
+            },
+            {
+              "at" : 2.4900000000000002,
+              "tone" : "plain",
+              "value" : "A simulation is not a working reactor."
+            },
+            {
+              "at" : 2.7799999999999998,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 4.4500000000000002,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 4.6399999999999997,
+              "tone" : "plain",
+              "value" : "✦ I’ll simulate the magnetic field."
+            },
+            {
+              "at" : 5.0599999999999996,
+              "tone" : "tool",
+              "value" : "  Shell: mpirun -n 24 .\/plasma_solver input.h5"
+            },
+            {
+              "at" : 5.79,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 6.1200000000000001,
+              "tone" : "dim",
+              "value" : "  Solving magnetohydrodynamics"
+            },
+            {
+              "at" : 8.4600000000000009,
+              "tone" : "dim",
+              "value" : "  Checking plasma stability…"
+            },
+            {
+              "at" : 12.19,
+              "tone" : "tool",
+              "value" : "  Writing confinement report"
+            },
+            {
+              "at" : 13.449999999999999,
+              "tone" : "ok",
+              "value" : "✦ Simulation complete. Review assumptions."
+            },
+            {
+              "at" : 14.18,
+              "tone" : "dim",
+              "value" : "  Report saved to artifacts\/plasma-report.txt"
+            },
+            {
+              "at" : 15.59,
+              "tone" : "plain",
+              "value" : ""
+            }
+          ],
+          "prompts" : [
+            {
+              "end" : 4.4199999999999999,
+              "ready" : 4.25,
+              "start" : 3.5699999999999998,
+              "value" : "Simulate a stable plasma configuration."
+            }
+          ]
+        },
+        {
+          "color" : 11848581,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 4.6799999999999997,
+              "tone" : "shell",
+              "value" : "mpirun -n 24 .\/plasma_solver input.h5"
+            },
+            {
+              "at" : 4.8200000000000003,
+              "tone" : "dim",
+              "value" : "tokamak mesh · 96,000 cells"
+            },
+            {
+              "at" : 5.1200000000000001,
+              "tone" : "dim",
+              "value" : "spawning solver pool (24)"
+            },
+            {
+              "at" : 5.3499999999999996,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 5.4199999999999999,
+              "tone" : "progress",
+              "value" : ""
+            },
+            {
+              "at" : 10.18,
+              "tone" : "dim",
+              "value" : "computing magnetic equilibrium"
+            },
+            {
+              "at" : 12.65,
+              "tone" : "dim",
+              "value" : "exporting confinement report"
+            },
+            {
+              "at" : 13.449999999999999,
+              "tone" : "ok",
+              "value" : "simulation complete · review required"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        276,
+        350,
+        1098,
+        648
+      ],
+      "title" : "fusion-reactor — gemini"
+    },
+    {
+      "birth" : 5.1900000000000004,
+      "panes" : [
+        {
+          "color" : 13216734,
+          "input" : "> ",
+          "lines" : [
+            {
+              "at" : 5.1900000000000004,
+              "tone" : "shell",
+              "value" : "aider habitat.md life-support.md"
+            },
+            {
+              "at" : 5.29,
+              "tone" : "tool",
+              "value" : "Aider · project: mars-colony"
+            },
+            {
+              "at" : 5.4000000000000004,
+              "tone" : "dim",
+              "value" : "Mapping habitat modules"
+            },
+            {
+              "at" : 5.54,
+              "tone" : "dim",
+              "value" : "Added habitat.md to the chat."
+            },
+            {
+              "at" : 5.7000000000000002,
+              "tone" : "dim",
+              "value" : "Added life-support.md to the chat."
+            },
+            {
+              "at" : 5.7800000000000002,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 6.46,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 6.6600000000000001,
+              "tone" : "plain",
+              "value" : "I’ll estimate the colony’s needs."
+            },
+            {
+              "at" : 6.9699999999999998,
+              "tone" : "shell",
+              "value" : "julia --project habitat_budget.jl --crew 100"
+            },
+            {
+              "at" : 7.29,
+              "tone" : "plain",
+              "value" : "oxygen recycling: 98% target"
+            },
+            {
+              "at" : 7.5700000000000003,
+              "tone" : "plain",
+              "value" : "water recovery: 95% target"
+            },
+            {
+              "at" : 8.1400000000000006,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 8.5800000000000001,
+              "tone" : "tool",
+              "value" : "habitat.md"
+            },
+            {
+              "at" : 8.7799999999999994,
+              "tone" : "add",
+              "value" : "+ Design radiation-shielded living quarters."
+            },
+            {
+              "at" : 9,
+              "tone" : "tool",
+              "value" : "life-support.md"
+            },
+            {
+              "at" : 9.1799999999999997,
+              "tone" : "add",
+              "value" : "+ Model a closed-loop water system."
+            },
+            {
+              "at" : 9.4900000000000002,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 9.8000000000000007,
+              "tone" : "ok",
+              "value" : "Updated the preliminary plan."
+            },
+            {
+              "at" : 10.710000000000001,
+              "tone" : "shell",
+              "value" : "julia --project check_life_support.jl"
+            },
+            {
+              "at" : 11.300000000000001,
+              "tone" : "ok",
+              "value" : "air supply: needs independent review"
+            },
+            {
+              "at" : 12.02,
+              "tone" : "ok",
+              "value" : "water budget: needs independent review"
+            }
+          ],
+          "prompts" : [
+            {
+              "end" : 6.2199999999999998,
+              "ready" : 6.0999999999999996,
+              "start" : 5.5300000000000002,
+              "value" : "Plan a self-sustaining Mars colony."
+            }
+          ]
+        }
+      ],
+      "rect" : [
+        118,
+        473,
+        952,
+        504
+      ],
+      "title" : "mars-colony — aider"
+    },
+    {
+      "birth" : 6.2800000000000002,
+      "panes" : [
+        {
+          "color" : 11848581,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 6.2800000000000002,
+              "tone" : "shell",
+              "value" : "dspsr -c 60 candidate.fil"
+            },
+            {
+              "at" : 6.3899999999999997,
+              "tone" : "dim",
+              "value" : "==> listening for extraterrestrial signals <=="
+            },
+            {
+              "at" : 6.5099999999999998,
+              "tone" : "plain",
+              "value" : "dedispersing radio telescope data"
+            },
+            {
+              "at" : 7.0599999999999996,
+              "tone" : "ok",
+              "value" : "candidate 1420 MHz · reviewing spectrum"
+            },
+            {
+              "at" : 7.7199999999999998,
+              "tone" : "ok",
+              "value" : "masking radio-frequency interference"
+            },
+            {
+              "at" : 8.2599999999999998,
+              "tone" : "ok",
+              "value" : "folding candidate signal"
+            },
+            {
+              "at" : 9.1699999999999999,
+              "tone" : "ok",
+              "value" : "candidate matches satellite telemetry"
+            },
+            {
+              "at" : 10.68,
+              "tone" : "plain",
+              "value" : "continuing the search"
+            },
+            {
+              "at" : 12.130000000000001,
+              "tone" : "plain",
+              "value" : "no confirmed alien signal"
+            },
+            {
+              "at" : 14.5,
+              "tone" : "plain",
+              "value" : "scanning next frequency"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        1218,
+        507,
+        623,
+        421
+      ],
+      "title" : "alien-signal — analysis"
+    },
+    {
+      "birth" : 7.5599999999999996,
+      "panes" : [
+        {
+          "color" : 10336748,
+          "input" : "❯ ",
+          "lines" : [
+            {
+              "at" : 7.5599999999999996,
+              "tone" : "shell",
+              "value" : "cdo ensmean scenario_*.nc ensemble.nc"
+            },
+            {
+              "at" : 7.7400000000000002,
+              "tone" : "dim",
+              "value" : "Loading climate model ensembles."
+            },
+            {
+              "at" : 8.0600000000000005,
+              "tone" : "ok",
+              "value" : "✓ ocean temperature loaded"
+            },
+            {
+              "at" : 8.4199999999999999,
+              "tone" : "ok",
+              "value" : "✓ atmospheric fields loaded"
+            },
+            {
+              "at" : 8.7799999999999994,
+              "tone" : "tool",
+              "value" : "⋯ calculating ensemble mean"
+            },
+            {
+              "at" : 10.050000000000001,
+              "tone" : "ok",
+              "value" : "✓ baseline scenario complete"
+            },
+            {
+              "at" : 11.26,
+              "tone" : "ok",
+              "value" : "✓ emissions scenario complete"
+            },
+            {
+              "at" : 12.449999999999999,
+              "tone" : "ok",
+              "value" : "✓ uncertainty bands calculated"
+            },
+            {
+              "at" : 13.029999999999999,
+              "tone" : "ok",
+              "value" : "Results ready for scientific review"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        974,
+        209,
+        744,
+        371
+      ],
+      "title" : "climate-model — zsh"
+    },
+    {
+      "birth" : 8.0600000000000005,
+      "panes" : [
+        {
+          "color" : 15246210,
+          "input" : "❯ ",
+          "lines" : [
+            {
+              "at" : 8.0600000000000005,
+              "tone" : "shell",
+              "value" : "python qiskit_bell_test.py"
+            },
+            {
+              "at" : 8.2100000000000009,
+              "tone" : "dim",
+              "value" : "Qiskit Aer · initializing simulator"
+            },
+            {
+              "at" : 8.4399999999999995,
+              "tone" : "tool",
+              "value" : "Preparing 16 qubits"
+            },
+            {
+              "at" : 8.7699999999999996,
+              "tone" : "ok",
+              "value" : "Applying Hadamard gates"
+            },
+            {
+              "at" : 9.1199999999999992,
+              "tone" : "ok",
+              "value" : "Running error correction"
+            },
+            {
+              "at" : 9.8000000000000007,
+              "tone" : "warn",
+              "value" : "Measuring quantum state"
+            },
+            {
+              "at" : 10.15,
+              "tone" : "ok",
+              "value" : "Simulation complete. Real hardware pending."
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        237,
+        189,
+        838,
+        453
+      ],
+      "title" : "quantum-computer — zsh"
+    },
+    {
+      "birth" : 8.5099999999999998,
+      "panes" : [
+        {
+          "color" : 13216734,
+          "input" : "❯ ",
+          "lines" : [
+            {
+              "at" : 8.5099999999999998,
+              "tone" : "shell",
+              "value" : "opencode run 'Investigate cellular aging'"
+            },
+            {
+              "at" : 8.6699999999999999,
+              "tone" : "tool",
+              "value" : "  Research · Literature"
+            },
+            {
+              "at" : 8.9499999999999993,
+              "tone" : "dim",
+              "value" : "→ Read papers\/senescence.md"
+            },
+            {
+              "at" : 9.3100000000000005,
+              "tone" : "dim",
+              "value" : "→ Read studies\/telomeres.md"
+            },
+            {
+              "at" : 9.7599999999999998,
+              "tone" : "tool",
+              "value" : "← Write notes\/research-plan.md"
+            },
+            {
+              "at" : 10.140000000000001,
+              "tone" : "add",
+              "value" : "+ compare senolytic approaches"
+            },
+            {
+              "at" : 10.82,
+              "tone" : "dim",
+              "value" : "$ python check_citations.py"
+            },
+            {
+              "at" : 11.529999999999999,
+              "tone" : "ok",
+              "value" : "Research plan needs expert review."
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        1128,
+        321,
+        664,
+        435
+      ],
+      "title" : "cure-aging — opencode"
+    },
+    {
+      "birth" : 8.9100000000000001,
+      "panes" : [
+        {
+          "color" : 13216734,
+          "input" : "❯ ",
+          "lines" : [
+            {
+              "at" : 8.9100000000000001,
+              "tone" : "shell",
+              "value" : "git log --oneline --graph -7"
+            },
+            {
+              "at" : 9.0999999999999996,
+              "tone" : "tool",
+              "value" : "* a627c9c Sketch closed timelike curves"
+            },
+            {
+              "at" : 9.1400000000000006,
+              "tone" : "plain",
+              "value" : "* b3f7e91 Calculate energy requirements"
+            },
+            {
+              "at" : 9.1799999999999997,
+              "tone" : "plain",
+              "value" : "* dc218fd Revisit causality paradox"
+            },
+            {
+              "at" : 9.2200000000000006,
+              "tone" : "plain",
+              "value" : "* 4271a8b Add safety checklist"
+            },
+            {
+              "at" : 9.2599999999999998,
+              "tone" : "dim",
+              "value" : "* 6193fc0 (tag: v0.1) Build a clock"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        509,
+        603,
+        819,
+        336
+      ],
+      "title" : "time-machine — git"
+    },
+    {
+      "birth" : 9.2699999999999996,
+      "panes" : [
+        {
+          "color" : 10336748,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 9.2699999999999996,
+              "tone" : "shell",
+              "value" : "mbgrid -I survey.mb-1 -O seafloor"
+            },
+            {
+              "at" : 9.5,
+              "tone" : "dim",
+              "value" : "MB-System · Atlantic sonar survey"
+            },
+            {
+              "at" : 9.7300000000000004,
+              "tone" : "plain",
+              "value" : "sector 01\/08  ·  scanning"
+            },
+            {
+              "at" : 10.140000000000001,
+              "tone" : "plain",
+              "value" : "sector 03\/08  ·  scanning"
+            },
+            {
+              "at" : 10.77,
+              "tone" : "plain",
+              "value" : "sector 05\/08  ·  anomaly"
+            },
+            {
+              "at" : 11.32,
+              "tone" : "plain",
+              "value" : "sector 07\/08  ·  mapping"
+            },
+            {
+              "at" : 12.390000000000001,
+              "tone" : "ok",
+              "value" : "sector 08\/08  ·  complete"
+            },
+            {
+              "at" : 12.970000000000001,
+              "tone" : "ok",
+              "value" : "Atlantis: still not found"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        1284,
+        623,
+        585,
+        320
+      ],
+      "title" : "atlantis — sonar"
+    },
+    {
+      "birth" : 9.5899999999999999,
+      "panes" : [
+        {
+          "color" : 11848581,
+          "input" : "❯ ",
+          "lines" : [
+            {
+              "at" : 9.5899999999999999,
+              "tone" : "shell",
+              "value" : "python align_corpus.py --model opus-mt"
+            },
+            {
+              "at" : 9.6899999999999995,
+              "tone" : "dim",
+              "value" : "[INFO] Loading parallel corpus"
+            },
+            {
+              "at" : 9.8699999999999992,
+              "tone" : "plain",
+              "value" : "[INFO] Aligning sentence pairs"
+            },
+            {
+              "at" : 10.300000000000001,
+              "tone" : "plain",
+              "value" : "[INFO] Evaluating translation quality"
+            },
+            {
+              "at" : 11.119999999999999,
+              "tone" : "ok",
+              "value" : "[INFO] Translation remains difficult."
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        66,
+        587,
+        701,
+        342
+      ],
+      "title" : "universal-language — zsh"
+    },
+    {
+      "birth" : 9.8800000000000008,
+      "panes" : [
+        {
+          "color" : 10671029,
+          "input" : "❯ ",
+          "lines" : [
+            {
+              "at" : 9.8800000000000008,
+              "tone" : "shell",
+              "value" : "torchrun --nproc_per_node=4 train.py"
+            },
+            {
+              "at" : 10.029999999999999,
+              "tone" : "dim",
+              "value" : "initializing model..."
+            },
+            {
+              "at" : 10.220000000000001,
+              "tone" : "plain",
+              "value" : "loading a suspicious amount of data"
+            },
+            {
+              "at" : 10.58,
+              "tone" : "ok",
+              "value" : "✓ training loop started"
+            },
+            {
+              "at" : 10.9,
+              "tone" : "plain",
+              "value" : "checkpoint: curiosity  0.3"
+            },
+            {
+              "at" : 11.26,
+              "tone" : "plain",
+              "value" : "checkpoint: common sense  pending"
+            },
+            {
+              "at" : 11.779999999999999,
+              "tone" : "ok",
+              "value" : "still not generally intelligent"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        417,
+        167,
+        831,
+        416
+      ],
+      "title" : "agi — training"
+    },
+    {
+      "birth" : 10.140000000000001,
+      "panes" : [
+        {
+          "color" : 10336748,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 10.140000000000001,
+              "tone" : "shell",
+              "value" : "julia --project cosmology_ensemble.jl"
+            },
+            {
+              "at" : 10.26,
+              "tone" : "plain",
+              "value" : "[universe 01] initializing physics"
+            },
+            {
+              "at" : 10.5,
+              "tone" : "plain",
+              "value" : "[universe 02] adjusting constants"
+            },
+            {
+              "at" : 10.77,
+              "tone" : "plain",
+              "value" : "[universe 03] stars forming"
+            },
+            {
+              "at" : 11.140000000000001,
+              "tone" : "plain",
+              "value" : "[universe 04] life detected?"
+            },
+            {
+              "at" : 11.65,
+              "tone" : "plain",
+              "value" : "[universe 05] coffee discovered"
+            },
+            {
+              "at" : 12.31,
+              "tone" : "plain",
+              "value" : "[universe 06] simulation running"
+            },
+            {
+              "at" : 13.07,
+              "tone" : "ok",
+              "value" : "[universe 07] out of memory"
+            },
+            {
+              "at" : 14.279999999999999,
+              "tone" : "plain",
+              "value" : "[universe 08] still loading"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        678,
+        646,
+        907,
+        358
+      ],
+      "title" : "multiverse — simulation"
+    },
+    {
+      "birth" : 10.380000000000001,
+      "panes" : [
+        {
+          "color" : 10671029,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 10.380000000000001,
+              "tone" : "shell",
+              "value" : "Rscript analyze_trials.R"
+            },
+            {
+              "at" : 10.405000000000001,
+              "tone" : "ok",
+              "value" : "Loading trial data in R"
+            },
+            {
+              "at" : 10.440000000000001,
+              "tone" : "tool",
+              "value" : "Comparing trial results"
+            },
+            {
+              "at" : 10.475000000000001,
+              "tone" : "dim",
+              "value" : "No universal cure identified"
+            },
+            {
+              "at" : 10.510000000000002,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 10.545000000000002,
+              "tone" : "plain",
+              "value" : "Further research required"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        88,
+        148,
+        687,
+        241
+      ],
+      "title" : "cure-cancer — research"
+    },
+    {
+      "birth" : 10.609999999999999,
+      "panes" : [
+        {
+          "color" : 10336748,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 10.609999999999999,
+              "tone" : "shell",
+              "value" : "obspy-scan seismic\/*.mseed"
+            },
+            {
+              "at" : 10.635,
+              "tone" : "tool",
+              "value" : "ObsPy · reading seismic stations"
+            },
+            {
+              "at" : 10.765000000000001,
+              "tone" : "plain",
+              "value" : "measuring ground deformation"
+            },
+            {
+              "at" : 10.895,
+              "tone" : "warn",
+              "value" : "elevated tremor detected"
+            },
+            {
+              "at" : 11.025,
+              "tone" : "ok",
+              "value" : "running eruption scenarios"
+            },
+            {
+              "at" : 11.154999999999999,
+              "tone" : "dim",
+              "value" : "forecast remains uncertain"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        1048,
+        257,
+        742,
+        357
+      ],
+      "title" : "volcano — simulation"
+    },
+    {
+      "birth" : 10.82,
+      "panes" : [
+        {
+          "color" : 15246210,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 10.82,
+              "tone" : "shell",
+              "value" : "blastn -query ancient.fasta -db nt"
+            },
+            {
+              "at" : 10.845000000000001,
+              "tone" : "tool",
+              "value" : "BLASTN · ancient DNA search"
+            },
+            {
+              "at" : 10.880000000000001,
+              "tone" : "tool",
+              "value" : "Query: fossil fragment"
+            },
+            {
+              "at" : 10.915000000000001,
+              "tone" : "plain",
+              "value" : "Searching reference database"
+            },
+            {
+              "at" : 10.950000000000001,
+              "tone" : "plain",
+              "value" : "Filtering low-complexity regions"
+            },
+            {
+              "at" : 10.985000000000001,
+              "tone" : "tool",
+              "value" : "Top matches:"
+            },
+            {
+              "at" : 11.020000000000001,
+              "tone" : "plain",
+              "value" : "  modern bacteria"
+            },
+            {
+              "at" : 11.055000000000001,
+              "tone" : "plain",
+              "value" : "  environmental contamination"
+            },
+            {
+              "at" : 11.09,
+              "tone" : "plain",
+              "value" : "Checking sequence damage"
+            },
+            {
+              "at" : 11.125,
+              "tone" : "dim",
+              "value" : "No viable dinosaur DNA found"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        222,
+        466,
+        495,
+        411
+      ],
+      "title" : "dinosaurs — genetics"
+    },
+    {
+      "birth" : 11.02,
+      "panes" : [
+        {
+          "color" : 11848581,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 11.02,
+              "tone" : "shell",
+              "value" : "julia --project food_supply.jl"
+            },
+            {
+              "at" : 11.045,
+              "tone" : "tool",
+              "value" : "REGION        STATUS"
+            },
+            {
+              "at" : 11.119999999999999,
+              "tone" : "ok",
+              "value" : "distribution  modeling"
+            },
+            {
+              "at" : 11.195,
+              "tone" : "ok",
+              "value" : "storage       modeling"
+            },
+            {
+              "at" : 11.27,
+              "tone" : "ok",
+              "value" : "transport     modeling"
+            },
+            {
+              "at" : 11.345000000000001,
+              "tone" : "warn",
+              "value" : "policy        needs review"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        1326,
+        605,
+        528,
+        270
+      ],
+      "title" : "world-hunger — plan"
+    },
+    {
+      "birth" : 11.199999999999999,
+      "panes" : [
+        {
+          "color" : 13216734,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 11.199999999999999,
+              "tone" : "shell",
+              "value" : "ros2 launch cleanup_robot sim.launch.py"
+            },
+            {
+              "at" : 11.225,
+              "tone" : "plain",
+              "value" : "ROS 2 · ocean cleanup robot"
+            },
+            {
+              "at" : 11.26,
+              "tone" : "tool",
+              "value" : "Loading navigation and perception nodes"
+            },
+            {
+              "at" : 11.295,
+              "tone" : "remove",
+              "value" : "- detect all floating objects"
+            },
+            {
+              "at" : 11.33,
+              "tone" : "remove",
+              "value" : "- ignore marine life"
+            },
+            {
+              "at" : 11.365,
+              "tone" : "add",
+              "value" : "+ classify floating plastics"
+            },
+            {
+              "at" : 11.4,
+              "tone" : "add",
+              "value" : "+ avoid marine animals"
+            },
+            {
+              "at" : 11.435,
+              "tone" : "add",
+              "value" : "+ plan route to collection point"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        144,
+        80,
+        801,
+        433
+      ],
+      "title" : "ocean-cleanup — robot"
+    },
+    {
+      "birth" : 11.369999999999999,
+      "panes" : [
+        {
+          "color" : 10336748,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 11.369999999999999,
+              "tone" : "shell",
+              "value" : "root -l dark_matter_search.C"
+            },
+            {
+              "at" : 11.395,
+              "tone" : "tool",
+              "value" : "ROOT · scanning detector events"
+            },
+            {
+              "at" : 11.584999999999999,
+              "tone" : "plain",
+              "value" : "background noise filtered"
+            },
+            {
+              "at" : 11.775,
+              "tone" : "ok",
+              "value" : "no confirmed detection"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        1227,
+        91,
+        632,
+        229
+      ],
+      "title" : "dark-matter — detector"
+    },
+    {
+      "birth" : 11.529999999999999,
+      "panes" : [
+        {
+          "color" : 11848581,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 11.529999999999999,
+              "tone" : "shell",
+              "value" : "freecadcmd lunar_habitat.FCMacro"
+            },
+            {
+              "at" : 11.555,
+              "tone" : "dim",
+              "value" : "FreeCAD · lunar habitat design"
+            },
+            {
+              "at" : 11.664999999999999,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 11.775,
+              "tone" : "ok",
+              "value" : "✓ select landing site"
+            },
+            {
+              "at" : 11.885,
+              "tone" : "ok",
+              "value" : "✓ estimate radiation shielding"
+            },
+            {
+              "at" : 11.994999999999999,
+              "tone" : "tool",
+              "value" : "· design dust-resistant airlock"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        319,
+        367,
+        743,
+        347
+      ],
+      "title" : "moon-base — construction"
+    },
+    {
+      "birth" : 11.68,
+      "panes" : [
+        {
+          "color" : 13216734,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 11.68,
+              "tone" : "shell",
+              "value" : "cat world_peace.md"
+            },
+            {
+              "at" : 11.705,
+              "tone" : "tool",
+              "value" : "  WORLD PEACE"
+            },
+            {
+              "at" : 11.74,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 11.775,
+              "tone" : "tool",
+              "value" : "  Step 1"
+            },
+            {
+              "at" : 11.81,
+              "tone" : "plain",
+              "value" : "  • Listen to everyone"
+            },
+            {
+              "at" : 11.845000000000001,
+              "tone" : "plain",
+              "value" : "  • Address underlying conflicts"
+            },
+            {
+              "at" : 11.880000000000001,
+              "tone" : "tool",
+              "value" : "  Open questions"
+            },
+            {
+              "at" : 11.915000000000001,
+              "tone" : "warn",
+              "value" : "  • Quite a few, actually."
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        935,
+        665,
+        742,
+        333
+      ],
+      "title" : "world-peace — plan"
+    },
+    {
+      "birth" : 11.82,
+      "panes" : [
+        {
+          "color" : 10671029,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 11.82,
+              "tone" : "shell",
+              "value" : "ros2 launch chef kitchen.launch.py"
+            },
+            {
+              "at" : 11.845000000000001,
+              "tone" : "ok",
+              "value" : "preheating simulated oven"
+            },
+            {
+              "at" : 11.965,
+              "tone" : "ok",
+              "value" : "chopping virtual onions"
+            },
+            {
+              "at" : 12.085000000000001,
+              "tone" : "ok",
+              "value" : "adding salt carefully"
+            },
+            {
+              "at" : 12.205,
+              "tone" : "warn",
+              "value" : "WARNING: pan is on fire"
+            },
+            {
+              "at" : 12.325000000000001,
+              "tone" : "ok",
+              "value" : "resetting kitchen simulation"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        1465,
+        243,
+        417,
+        348
+      ],
+      "title" : "robot-chef — kitchen"
+    },
+    {
+      "birth" : 11.949999999999999,
+      "panes" : [
+        {
+          "color" : 10336748,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 11.949999999999999,
+              "tone" : "shell",
+              "value" : "julia --project raytrace_blackhole.jl"
+            },
+            {
+              "at" : 11.975,
+              "tone" : "dim",
+              "value" : "┌─────────────────────────┐"
+            },
+            {
+              "at" : 11.9785,
+              "tone" : "tool",
+              "value" : "│  BLACK HOLE SIMULATOR   │"
+            },
+            {
+              "at" : 11.981999999999999,
+              "tone" : "dim",
+              "value" : "├─────────────────────────┤"
+            },
+            {
+              "at" : 11.9855,
+              "tone" : "plain",
+              "value" : "│ mass: 4 million suns    │"
+            },
+            {
+              "at" : 11.988999999999999,
+              "tone" : "plain",
+              "value" : "│ event horizon: present  │"
+            },
+            {
+              "at" : 11.9925,
+              "tone" : "plain",
+              "value" : "│ spaghettification: yes  │"
+            },
+            {
+              "at" : 11.996,
+              "tone" : "dim",
+              "value" : "└─────────────────────────┘"
+            },
+            {
+              "at" : 11.999499999999999,
+              "tone" : "ok",
+              "value" : "simulation complete"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        749,
+        111,
+        723,
+        418
+      ],
+      "title" : "black-hole — simulation"
+    },
+    {
+      "birth" : 12.07,
+      "panes" : [
+        {
+          "color" : 15246210,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 12.07,
+              "tone" : "shell",
+              "value" : "Rscript compare_inscriptions.R"
+            },
+            {
+              "at" : 12.095000000000001,
+              "tone" : "tool",
+              "value" : "Comparing inscription corpus in R"
+            },
+            {
+              "at" : 12.130000000000001,
+              "tone" : "ok",
+              "value" : "glyph 1: bird"
+            },
+            {
+              "at" : 12.165000000000001,
+              "tone" : "tool",
+              "value" : "glyph 2: water"
+            },
+            {
+              "at" : 12.200000000000001,
+              "tone" : "warn",
+              "value" : "glyph 3: sun"
+            },
+            {
+              "at" : 12.235000000000001,
+              "tone" : "remove",
+              "value" : "translation uncertain"
+            },
+            {
+              "at" : 12.270000000000001,
+              "tone" : "dim",
+              "value" : "consult an Egyptologist"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        79,
+        576,
+        612,
+        371
+      ],
+      "title" : "ancient-egypt — archaeology"
+    },
+    {
+      "birth" : 12.18,
+      "panes" : [
+        {
+          "color" : 11848581,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 12.18,
+              "tone" : "shell",
+              "value" : "cat levitation-plan.json"
+            },
+            {
+              "at" : 12.205,
+              "tone" : "dim",
+              "value" : "{"
+            },
+            {
+              "at" : 12.212,
+              "tone" : "tool",
+              "value" : "  \"method\": \"magnetic\","
+            },
+            {
+              "at" : 12.218999999999999,
+              "tone" : "tool",
+              "value" : "  \"subject\": \"frog\","
+            },
+            {
+              "at" : 12.226000000000001,
+              "tone" : "plain",
+              "value" : "  \"power\": \"a lot\","
+            },
+            {
+              "at" : 12.233000000000001,
+              "tone" : "ok",
+              "value" : "  \"status\": \"theoretical\","
+            },
+            {
+              "at" : 12.24,
+              "tone" : "ok",
+              "value" : "  \"safety_review\": \"required\""
+            },
+            {
+              "at" : 12.247,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 12.254,
+              "tone" : "warn",
+              "value" : ""
+            },
+            {
+              "at" : 12.260999999999999,
+              "tone" : "dim",
+              "value" : "}"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        1204,
+        584,
+        567,
+        383
+      ],
+      "title" : "levitation — physics"
+    },
+    {
+      "birth" : 12.289999999999999,
+      "panes" : [
+        {
+          "color" : 11848581,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 12.289999999999999,
+              "tone" : "shell",
+              "value" : "Rscript brew_response_surface.R"
+            },
+            {
+              "at" : 12.315,
+              "tone" : "ok",
+              "value" : "Water  [||||||||||          92 C]"
+            },
+            {
+              "at" : 12.3185,
+              "tone" : "tool",
+              "value" : "Beans  [||||||||||||||      18 g]"
+            },
+            {
+              "at" : 12.321999999999999,
+              "tone" : "dim",
+              "value" : "Grind: medium-fine"
+            },
+            {
+              "at" : 12.3255,
+              "tone" : "tool",
+              "value" : "BREW     TIME    YIELD"
+            },
+            {
+              "at" : 12.328999999999999,
+              "tone" : "plain",
+              "value" : "espresso 28s     36g"
+            },
+            {
+              "at" : 12.3325,
+              "tone" : "plain",
+              "value" : "filter   3min    300g"
+            },
+            {
+              "at" : 12.336,
+              "tone" : "dim",
+              "value" : "human    awake   pending"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        556,
+        313,
+        722,
+        322
+      ],
+      "title" : "coffee — optimization"
+    },
+    {
+      "birth" : 12.390000000000001,
+      "panes" : [
+        {
+          "color" : 10336748,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 12.390000000000001,
+              "tone" : "shell",
+              "value" : "sage wormhole_metric.sage"
+            },
+            {
+              "at" : 12.415000000000001,
+              "tone" : "tool",
+              "value" : "checking spacetime metric"
+            },
+            {
+              "at" : 12.450000000000001,
+              "tone" : "ok",
+              "value" : "[====================]"
+            },
+            {
+              "at" : 12.485000000000001,
+              "tone" : "plain",
+              "value" : "exotic matter: not found"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        1390,
+        112,
+        468,
+        259
+      ],
+      "title" : "wormholes — physics"
+    },
+    {
+      "birth" : 12.49,
+      "panes" : [
+        {
+          "color" : 15246210,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 12.49,
+              "tone" : "shell",
+              "value" : "ros2 launch safety_monitor test.launch.py"
+            },
+            {
+              "at" : 12.515000000000001,
+              "tone" : "tool",
+              "value" : "✓ follow human instructions"
+            },
+            {
+              "at" : 12.550000000000001,
+              "tone" : "dim",
+              "value" : "✓ avoid harming humans"
+            },
+            {
+              "at" : 12.585000000000001,
+              "tone" : "tool",
+              "value" : "✓ locate emergency stop"
+            },
+            {
+              "at" : 12.620000000000001,
+              "tone" : "plain",
+              "value" : "3 checks passed in simulation"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        383,
+        689,
+        767,
+        280
+      ],
+      "title" : "robot-uprising — safety"
+    },
+    {
+      "birth" : 12.58,
+      "panes" : [
+        {
+          "color" : 13216734,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 12.58,
+              "tone" : "shell",
+              "value" : "Rscript analyze_sleep_study.R"
+            },
+            {
+              "at" : 12.605,
+              "tone" : "ok",
+              "value" : "✓ load sleep study data"
+            },
+            {
+              "at" : 12.640000000000001,
+              "tone" : "ok",
+              "value" : "✓ compare REM recordings"
+            },
+            {
+              "at" : 12.675000000000001,
+              "tone" : "tool",
+              "value" : "◌ analyzing dream reports"
+            },
+            {
+              "at" : 12.710000000000001,
+              "tone" : "warn",
+              "value" : "⋯ interpretation: uncertain"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        993,
+        56,
+        814,
+        193
+      ],
+      "title" : "dreams — decoder"
+    },
+    {
+      "birth" : 12.67,
+      "panes" : [
+        {
+          "color" : 10671029,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 12.67,
+              "tone" : "shell",
+              "value" : "cdo sinfo forecast.nc"
+            },
+            {
+              "at" : 12.695,
+              "tone" : "tool",
+              "value" : "FORECAST          STATUS"
+            },
+            {
+              "at" : 12.707000000000001,
+              "tone" : "plain",
+              "value" : "rain              likely"
+            },
+            {
+              "at" : 12.718999999999999,
+              "tone" : "ok",
+              "value" : "sunshine          possible"
+            },
+            {
+              "at" : 12.731,
+              "tone" : "plain",
+              "value" : "control           unavailable"
+            },
+            {
+              "at" : 12.743,
+              "tone" : "plain",
+              "value" : "umbrella          recommended"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        59,
+        233,
+        513,
+        303
+      ],
+      "title" : "weather-control — zsh"
+    },
+    {
+      "birth" : 12.75,
+      "panes" : [
+        {
+          "color" : 10336748,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 12.75,
+              "tone" : "shell",
+              "value" : "python qiskit_teleportation.py"
+            },
+            {
+              "at" : 12.775,
+              "tone" : "dim",
+              "value" : "Qiskit Aer · preparing qubits"
+            },
+            {
+              "at" : 12.793000000000001,
+              "tone" : "tool",
+              "value" : "[===============     ]"
+            },
+            {
+              "at" : 12.811,
+              "tone" : "ok",
+              "value" : "transmitting quantum state, not a person"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        1298,
+        455,
+        581,
+        379
+      ],
+      "title" : "teleportation — physics"
+    },
+    {
+      "birth" : 12.83,
+      "panes" : [
+        {
+          "color" : 10671029,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 12.83,
+              "tone" : "shell",
+              "value" : "just watch --all"
+            },
+            {
+              "at" : 12.84,
+              "tone" : "ok",
+              "value" : "Attached to 32 terminal sessions."
+            },
+            {
+              "at" : 12.85,
+              "tone" : "plain",
+              "value" : "24 workers active  ·  48 jobs queued"
+            },
+            {
+              "at" : 12.880000000000001,
+              "tone" : "plain",
+              "value" : ""
+            },
+            {
+              "at" : 12.9,
+              "tone" : "progress",
+              "value" : ""
+            },
+            {
+              "at" : 12.94,
+              "tone" : "dim",
+              "value" : "fusion → plasma  ·  ETA unknown"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        },
+        {
+          "color" : 10336748,
+          "input" : "",
+          "lines" : [
+            {
+              "at" : 12.83,
+              "tone" : "shell",
+              "value" : "log stream --style compact"
+            },
+            {
+              "at" : 12.859999999999999,
+              "tone" : "dim",
+              "value" : "[runner] launching moon base"
+            },
+            {
+              "at" : 12.91,
+              "tone" : "ok",
+              "value" : "[riemann] proof still pending"
+            },
+            {
+              "at" : 13.029999999999999,
+              "tone" : "warn",
+              "value" : "WindowServer unresponsive"
+            },
+            {
+              "at" : 13.130000000000001,
+              "tone" : "remove",
+              "value" : "panic: watchdog timeout"
+            }
+          ],
+          "prompts" : [
+
+          ]
+        }
+      ],
+      "rect" : [
+        675,
+        452,
+        785,
+        244
+      ],
+      "title" : "fanout supervisor — zsh"
+    }
+  ]
+}

@@ -2,4 +2,6 @@
 exports/
 review/
 comparison/
-.render.*/
+node_modules/
+dist/
+web/preview-audio.m4a
