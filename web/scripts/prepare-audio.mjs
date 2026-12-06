@@ -10,6 +10,7 @@ try {
     ["web/scripts/synthesize-keystrokes.py", keys],
     { stdio: "inherit" },
   );
+  if (result.error) throw result.error;
   if (result.status !== 0) throw Error("Unable to synthesize keystrokes");
   const filter = await readFile("audio/mix.ffgraph", "utf8");
   result = spawnSync(
@@ -35,6 +36,7 @@ try {
     ],
     { stdio: "inherit" },
   );
+  if (result.error) throw result.error;
   if (result.status !== 0) throw Error("Unable to prepare preview audio");
 } finally {
   await rm(dir, { recursive: true, force: true });
